@@ -10,7 +10,7 @@
 
 # Project Progress
 
-**[21/05/2020]:** Meeting with al the mentors on Google meet to discuss steps about visualization on the dashboard and selection of queries for statistical analysis.<br>
+**[21/05/2020]:** Meeting with all the mentors on Google meet to discuss steps about visualization on the dashboard and selection of queries for statistical analysis.<br>
 
 **[18/05/2020]:** I performed SPARQL queries on the DBpedia platform from the profiling research paper. In  order to run Dockerized DBpedia, I installed docker and learned the basics of creating image file and composing the docker.<br>
 
