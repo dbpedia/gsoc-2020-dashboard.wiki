@@ -10,12 +10,18 @@
 
 # Project Progress
 
-**[21/05/2020]:** Meeting with all the mentors on Google meet to discuss steps about visualization on the dashboard and selection of queries for statistical analysis.<br>
+**[01/06/2020]:** I made an initial commit of the _project structure_ in the repository. Additionally, I started with the _rdflib's SPARQLWrapper_ library to query the endpoint. Moreover, the reason behind using this library is that, it provides methods that handle the requests efficiently, which is better option than requesting the endpoint manually using _requests_ package of python. My next step includes exploring SPARQLWrapper completely to execute complex queries to the endpoint.<br>
+
+**[28/05/2020]:** Meeting with all the mentors on Google Meet to discuss steps about metrics calculation using SPARQL queries and explore rdflib python library.<br>
+
+**[24/05/2020]:** I am exploring libraries to query the endpoint and as discussed with the mentors, priority will be given to the rdflib as it is a popular standard library. I am also going to explore sparql-client which is similar to rdflib. Apart from this, I am studying to figure out how different versions of the latest core can be determined to show the rate at which the data is increasing.<br>
+
+**[21/05/2020]:** Meeting with all the mentors on Google Meet to discuss steps about visualization on the dashboard and selection of queries for statistical analysis.<br>
 
 **[18/05/2020]:** I performed SPARQL queries on the DBpedia platform from the profiling research paper. In  order to run Dockerized DBpedia, I installed docker and learned the basics of creating image file and composing the docker.<br>
 
 **[15/05/2020]:** I got started with reading the research papers that were given to me and studied how the SPARQL queries work. Papers of performing statistical analysis and profiling using SPARQL queries were given.<br>
 
-**[14/05/2020]:** Meeting with all the mentors on Google Meet to discuss "Getting Started" phase of the project.<br>
+**[14/05/2020]:** Meeting with all the mentors on Google Meet to discuss _Getting Started_ phase of the project.<br>
 
-**[04/05/2020]:** Proposal acceptance and community bonnding period started.<br>
+**[04/05/2020]:** Proposal acceptance and community bonding period started.<br>
