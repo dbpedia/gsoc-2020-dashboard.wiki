@@ -10,7 +10,7 @@
 
 # Project Progress
 
-**[12/06/2020]:** Meeting with all the mentors on Google Meet to discuss steps about the prototype and other visualizations for the dashboard. Additionally, deployment on the dbpedia's server using docker container was also discussed. Furthermore, I made changes in the source code by adding dockerfile to dockerize the application. <br>
+**[12/06/2020]:** Meeting with all the mentors on Google Meet to discuss steps about the prototype and other visualizations for the dashboard. Additionally, deployment on the dbpedia's server using docker container was also discussed. Furthermore, I made changes in the source code by adding the dockerfile to dockerize the application. <br>
 
 **[11/06/2020]:** I committed the code for initializing the dashboard web application. The task was to pull the data from the dbpedia's server using SPARQLWrapper and parse the JSON response in order to visualize the data. I explored the plotly library for plotting the sunburst chart.<br>
 
