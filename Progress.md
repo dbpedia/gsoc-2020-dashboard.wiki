@@ -10,6 +10,14 @@
 
 # Project Progress
 
+**[12/06/2020]:** Meeting with all the mentors on Google Meet to discuss steps about the prototype and other visualizations for the dashboard. Additionally, deployment on the dbpedia's server using docker container was also discussed. Furthermore, I made changes in the source code by adding dockerfile to dockerize the application. <br>
+
+**[11/06/2020]:** I committed the code for initializing the dashboard web application. The task was to pull the data from the dbpedia's server using SPARQLWrapper and parse the JSON response in order to visualize the data. I explored the plotly library for plotting the sunburst chart.<br>
+
+**[08/06/2020]:** In these days, I worked with dbpedia's database for fetching the ontology classes and explored the hierarchy. As dbpedia has hundreds of classes and subclasses, it is quite difficult to instantly get the information of the required class. Hence, I worked on fetching the data by executing specific SPARQL queries for the visualization.<br>
+
+**[04/06/2020]:** Meeting with all the mentors on Google Meet to discuss the comparisons of the results that were obtained by executing the SPARQL queries.<br>
+
 **[01/06/2020]:** I made an initial commit of the _project structure_ in the repository. Additionally, I started with the _rdflib's SPARQLWrapper_ library to query the endpoint. Moreover, the reason behind using this library is that, it provides methods that handle the requests efficiently, which is better option than requesting the endpoint manually using _requests_ package of python. My next step includes exploring SPARQLWrapper completely to execute complex queries to the endpoint.<br>
 
 **[28/05/2020]:** Meeting with all the mentors on Google Meet to discuss steps about metrics calculation using SPARQL queries and explore rdflib python library.<br>
