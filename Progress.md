@@ -10,9 +10,26 @@
 
 # Project Progress
 
-**[22/06/2020]:** I added polar charts of first three popular classes and their instances count. Along with this, I also implemented the design of fetching the data from json files that are saved after getting the response of SPARQL queries. This helps in displaying the results faster on the dashboard as processing queries may take some time. Therefore, data from the last query response will be stored in the file that will be further process for the visualization<br>
+**[16/07/2020]:**  Meeting with the mentor to discuss next steps about adding new statistics from SPORTAL paper's SPARQL queries and submitting the mocks for whole dashboard for reviews and comments.
 
-**[21/06/2020]:** I made changes in the dashboad by adding tabs to visualize multiple charts. In addition to this, I added loaders and callbacks for the visualizations. <br>
+**[11/07/2020]:**  In these days, I explored tools for prototyping all the webpages of the dashboard and described future plans for home page of the dashboard. For home page, I decided to follow one of the research papers suggested by my mentors for SPARQL queries. Based on the queries, I will display the general statistics of the loaded data core of the dbpedia.
+
+**[09/07/2020]:**  Meeting with mentors (Luca and Jan) to discuss next steps about adding new statistics from SPORTAL paper's SPARQL queries and designing mocks for whole dashboard.
+
+**[04/07/2020]:** These days I worked on installing the required tools on the DBpedia's server to deploy the dashboard and run _dockerized-dbpedia_. I uploaded the dashboard's docker image on docker hub and pulled it on DBpedia's server. Lastly, I deployed the dashboard on the the server (live prototype). As the dashboard will use latest core for all the analysis and visualizations, I ran the _dockerized-dbpedia_ to query the latest core. Downloading, Storing and Loading phases of the latest core took almost 12 hours, after which I connected the latest core with the dashboard. At this point, the visualizations have all the statistics of latest core data.
+
+![sunburst of ontologies hierarchy of latest-core](https://github.com/dbpedia/gsoc-2020-dashboard/blob/master/wiki/sunburst.png)
+
+**[02/07/2020]:** Meeting with mentors to show the progress of designing the treemap and solve the issues of server deployment.
+
+**[30/06/2020]:**  I explored the docker SDK to handle several events of dockerized-dbpedia's docker images. I pushed the docker image of the dashboard on the dockerhub for testing purpose. Additionally, I made changes in the python code to save the results of SPARQL queries in local files that acts as caching.
+
+**[25/06/2020]:** Meeting with all the mentors to discuss about the deployment on the server and plotting the hierarchy graph like treemap. The treemap of ontologies hierarchy consists of classes count with zoomable functionality. I referred this link to design the treemap:
+[http://bl.ocks.org/ganeshv/6a8e9ada3ab7f2d88022](http://bl.ocks.org/ganeshv/6a8e9ada3ab7f2d88022)
+
+**[22/06/2020]:** I added polar charts of first three popular classes and their instances count. Along with this, I also implemented the design of fetching the data from json files that are saved after getting the response of SPARQL queries. This helps in displaying the results faster on the dashboard as processing queries may take some time. Therefore, data from the last query response will be stored in the file that will be further process for the visualization.<br>
+
+**[21/06/2020]:** I made changes in the dashboard by adding tabs to visualize multiple charts. In addition to this, I added loaders and callbacks for the visualizations. <br>
 
 **[18/06/2020]:** Meeting with all the mentors on Google Meet to discuss steps about the visualizations of instances count and discussion of SPARQL queries to get the instances count of popular classes. <br>
 
