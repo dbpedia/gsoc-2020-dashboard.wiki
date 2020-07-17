@@ -10,6 +10,8 @@
 
 # Project Progress
 
+**[17/07/2020]:**  I completed the design of mockups and submitted in the slack channel where my mentors will review them and give comments on each one of them. Based on the comments, I will make changes and create the home page that will be embedded in the live dashboard.
+
 **[16/07/2020]:**  Meeting with the mentor to discuss next steps about adding new statistics from SPORTAL paper's SPARQL queries and submitting the mocks for whole dashboard for reviews and comments.
 
 **[11/07/2020]:**  In these days, I explored tools for prototyping all the webpages of the dashboard and described future plans for home page of the dashboard. For home page, I decided to follow one of the research papers suggested by my mentors for SPARQL queries. Based on the queries, I will display the general statistics of the loaded data core of the dbpedia.
