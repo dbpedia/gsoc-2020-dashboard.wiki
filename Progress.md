@@ -16,7 +16,7 @@
 
 **[09/07/2020]:**  Meeting with mentors (Luca and Jan) to discuss next steps about adding new statistics from SPORTAL paper's SPARQL queries and designing mocks for whole dashboard.
 
-**[04/07/2020]:** These days I worked on installing the required tools on the DBpedia's server to deploy the dashboard and run _dockerized-dbpedia_. I uploaded the dashboard's docker image on docker hub and pulled it on DBpedia's server. Lastly, I deployed the dashboard on the the server (live prototype). As the dashboard will use latest core for all the analysis and visualizations, I ran the _dockerized-dbpedia_ to query the latest core. Downloading, Storing and Loading phases of the latest core took almost 12 hours, after which I connected the latest core with the dashboard. At this point, the visualizations have all the statistics of latest core data.
+**[04/07/2020]:** These days, I worked on installing the required tools on the DBpedia's server to deploy the dashboard and run _dockerized-dbpedia_. I uploaded the dashboard's docker image on docker hub and pulled it on DBpedia's server. Lastly, I deployed the dashboard on the server (live prototype). As the dashboard will use latest core for all the analysis and visualizations, I ran the _dockerized-dbpedia_ to query the latest core. Downloading, Storing and Loading phases of the latest core took almost 12 hours, after which I connected the latest core with the dashboard. At this point, the visualizations have all the statistics of latest core data.
 
 ![sunburst of ontologies hierarchy of latest-core](https://github.com/dbpedia/gsoc-2020-dashboard/blob/master/wiki/sunburst.png)
 
