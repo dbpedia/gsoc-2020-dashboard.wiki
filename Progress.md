@@ -10,6 +10,10 @@
 
 # Project Progress
 
+**[23/07/2020]:**  Meeting with mentors (Luca and Jan) for feedback of the design and modifications for visualization of sunburst and bar charts. Modification of sunburst includes making it zoomable and limit the levels of hierarchy. For this feature, I am exploring how to integrate d3.js' functionality with plotly and flask.
+
+**[20/07/2020]:**  In these days, I started with designing the general analytics page of the dashboard by querying the latest core to get the statistics of classes, triples and properties. Additionally, I am working on integration of the SPARQL query editor with the functionality to display the result in different formats
+
 **[17/07/2020]:**  I completed the design of mockups and submitted in the slack channel where my mentors will review them and give comments on each one of them. Based on the comments, I will make changes and create the home page that will be embedded in the live dashboard.
 
 **[16/07/2020]:**  Meeting with the mentor to discuss next steps about adding new statistics from SPORTAL paper's SPARQL queries and submitting the mocks for whole dashboard for reviews and comments.
