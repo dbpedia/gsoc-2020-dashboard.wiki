@@ -10,6 +10,10 @@
 
 # Project Progress
 
+**[27/07/2020]:**  I am coding for the toggle button that helps users in switching the visualization of treemap and sunburst in the common part of the dashboard. This helps in saving the space required on the dashboard. These two graphs are for the same purpose but each of them has its own specifications and use cases. Additionally, I have also included the "about" page in the dashboard and where I will include the information about the dashboard like why it is designed and what problem does it solve. My next step includes designing the documentation page where I will be writting the content that helps users to use the dashboard in effective way.
+
+**[25/07/2020]:**  These days I am working on exploring the plotly library and recently plotly introduced the treemap plot. So, as per the discussions with mentors, I am re-designing the dashboard and plotting the zoomable sunburst and treemap on a single page. Initially, for treemap there was a problem with integration with the flask framework as I was using the library d3.js but now plotly provides the support for treemap (https://plotly.com/python/treemaps/).
+
 **[23/07/2020]:**  Meeting with mentors (Luca and Jan) for feedback of the design and modifications for visualization of sunburst and bar charts. Modification of sunburst includes making it zoomable and limit the levels of hierarchy. For this feature, I am exploring how to integrate d3.js' functionality with plotly and flask.
 
 **[20/07/2020]:**  In these days, I started with designing the general analytics page of the dashboard by querying the latest core to get the statistics of classes, triples and properties. Additionally, I am working on integration of the SPARQL query editor with the functionality to display the result in different formats
