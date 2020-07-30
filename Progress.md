@@ -12,7 +12,7 @@
 
 **[29/07/2020]:**  I successfully integrated treemap and zoomable sunburst in the dashboard with toggle button that helps users in switching between these two visualizations.
 
-[homepageplots](https://raw.githubusercontent.com/dbpedia/gsoc-2020-dashboard/master/wiki/homepageplots.png)
+![homepageplots](https://raw.githubusercontent.com/dbpedia/gsoc-2020-dashboard/master/wiki/homepageplots.png)
 
 **[27/07/2020]:**  I am coding for the toggle button that helps users in switching the visualization of treemap and sunburst in the common part of the dashboard. This helps in saving the space required on the dashboard. These two graphs are for the same purpose but each of them has its own specifications and use cases. Additionally, I have also included the "about" page in the dashboard and where I will include the information about the dashboard like why it is designed and what problem does it solve. My next step includes designing the documentation page where I will be writting the content that helps users to use the dashboard in effective way.
 
