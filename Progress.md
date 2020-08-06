@@ -10,6 +10,10 @@
 
 # Project Progress
 
+**[06/07/2020]:**  Meeting with all the mentors to discuss plans for the final month of Google Summer of Code. In this meeting, we discussed about the documentation, tests, final product delivery and new ideas that is to be implemented in the dashboard. The new ideas include usage of GitHub API and Docker's SDK. Therefore, I will again draft the ideas and post them in the community forum for the feedback. Additionally, I posted in the forum and Slack channel about the feedback of existing dashboard. Based on community's feedback, I will implement new functionalities and improve the dashboard.
+
+**[03/07/2020]:**  I made changes in the dashboard in the about page for displaying the basic description of the project. This page will include more content link to the GitHub repository, forum of DBpedia and other details related to the dashboard.
+
 **[29/07/2020]:**  I successfully integrated treemap and zoomable sunburst in the dashboard with toggle button that helps users in switching between these two visualizations.
 
 ![homepageplots](https://raw.githubusercontent.com/dbpedia/gsoc-2020-dashboard/master/wiki/homepageplots.png)
