@@ -1,5 +1,3 @@
-### 2-3 lines about your daily/2 days work
-
 # About
 
 * Name: Karan Bhaveshbhai Kharecha
