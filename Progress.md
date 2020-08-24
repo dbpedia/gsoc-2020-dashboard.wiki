@@ -16,6 +16,10 @@
 
 **[12/08/2020]:**  I completed the funtionality of storing statistics of current latest core in the file and retrieving from it rather than querying the endpoint.
 
+![homepageplots](https://raw.githubusercontent.com/dbpedia/gsoc-2020-dashboard/master/wiki/general_stats_1.png)
+
+![homepageplots](https://raw.githubusercontent.com/dbpedia/gsoc-2020-dashboard/master/wiki/general_stats_2.png)
+
 **[10/08/2020]:**  These days, I am working on the documentation, test cases and file caching. I explored several ways to implement the functionality that includes caching the data. This will help in loading the data faster than before as statistics will not be calculated everytime the code changes. Additionally, when the latest-core is updated, statistics of previous version will be preserved.
 
 **[06/08/2020]:**  Meeting with all the mentors to discuss plans for the final month of Google Summer of Code. In this meeting, we discussed about the documentation, tests, final product delivery and new ideas that is to be implemented in the dashboard. The new ideas include usage of GitHub API and Docker's SDK. Therefore, I will again draft the ideas and post them in the community forum for the feedback. Additionally, I posted in the forum and Slack channel about the feedback of existing dashboard. Based on community's feedback, I will implement new functionalities and improve the dashboard.
