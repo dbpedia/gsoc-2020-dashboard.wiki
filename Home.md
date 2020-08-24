@@ -29,7 +29,7 @@ Event, SocietalEvent, 96973
 ***
 **It terms of removing features:**
 
-SPARQL query of ontology hierarchy returns several classes that are not connected to any other class. Therefore, such orphan classes with no parent class are removed. Below image shows the class named DUL.owl#Event and DUL.owl#InformationObject that are not related to DBpedia's owlThing ontology. Hence, such data points are removed.
+SPARQL query of ontology hierarchy returns several classes that are not connected to any other class. Therefore, such orphan classes with no parent class are removed. Below image shows the class named *DUL.owl#Event* and *DUL.owl#InformationObject* that are not related to DBpedia's owlThing ontology. Hence, such data points are removed.
 
 ![sunburst of ontologies hierarchy of latest-core](https://github.com/dbpedia/gsoc-2020-dashboard/blob/master/wiki/orphanclass.png)
 ***
