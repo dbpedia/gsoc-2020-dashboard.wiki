@@ -50,6 +50,10 @@ In the below image, several cards are displayed. The values in the cards are ret
 
 ![instances count](https://raw.githubusercontent.com/dbpedia/gsoc-2020-dashboard/master/wiki/general_stats_2.png)
 
+The bottom most section of the dashboard is of SPARQL query editor where users can specify the version, format and timeout values. At present, the query will be executed on just latest core. In the below image, it can be seen that users will not have to go back or switch tabs for the response that they have received. When the number of rows are more, **table will have number of pages**, keeping the maximum height of table as it is. This greatly helps users in getting their statistics in more readable format.
+
+![instances count](https://raw.githubusercontent.com/dbpedia/gsoc-2020-dashboard/master/wiki/table.png)
+
 ## Development Life Cycle:
 Tools and Frameworks used for developing this system:
 1) [Flask](https://flask.palletsprojects.com/en/1.1.x/) framework (for backend operations and handling requests)
