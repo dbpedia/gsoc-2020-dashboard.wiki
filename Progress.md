@@ -12,7 +12,11 @@
 
 **[17/08/2020]:**  After test cases, next step is to build continuous integration pipeline using GitHub actions that will help even after GSoC, when multiple developers will be contributing to this project. I studied the concepts of CI/CD pipelines to develop a robust workflow. However, at present,  deployment is done manually on assigned DBpedia's server. Hence, next step is to include continuous deployment. This step will add more commands to .yml file of the repository. These additional commands will build docker image file and after the successful build, it will be deployed on DBpedia's server.
 
-**[14/08/2020]:**  These days, I am building test cases for different scanarios. These test cases will help in determining the quality of code that has been written. The dashboard highly relies on the connectivity with the endpoint, and the response format. Therefore, there are several methods that validates the response and convert it to usable data structures. These methods are critical as they produce specific type of data structures, that are used for plotting graphs. Moreover, test cases to validate the cached files are also included in the code.
+**[14/08/2020]:**  These days, I am building test cases for different scanarios. These test cases will help in determining the quality of code that has been written. The dashboard highly relies on the connectivity with the endpoint, and the response format. Therefore, there are several methods that validates the response and convert it to usable data structures. These methods are critical as they produce specific type of data structures, that are used for plotting graphs. Moreover, test cases to validate the cached files are also included in the code. Below images show the two test cases that validates the cached files and json parser method.
+
+![homepageplots](https://raw.githubusercontent.com/dbpedia/gsoc-2020-dashboard/master/wiki/test_datafiles.png)
+
+![homepageplots](https://raw.githubusercontent.com/dbpedia/gsoc-2020-dashboard/master/wiki/test_jsonparser.png)
 
 **[12/08/2020]:**  I completed the funtionality of storing statistics of current latest core in the file and retrieving from it rather than querying the endpoint.
 
