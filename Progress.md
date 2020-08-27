@@ -8,6 +8,10 @@
 
 # Project Progress
 
+**[26/08/2020]:**  As per the last meeting, I made the changes and plotted dynamic bar chart that changes that changes itself as per the click events on the ontologies' treemap and zoomable sunburst. Additionally, I made changes in the test cases as new SPARQL query was used and response parsing was changed.
+
+**[25/08/2020]:**  Meeting with mentor Luca and Jan for discussion for few final changes that were required for DBpedia community's feedback.
+
 **[21/08/2020]:**  Meeting with mentor Luca for discussion on final deliverable of dashboard. This meeting included discussions related to documentation, test cases, creating blog/gist to provide the link of the project for final evaluation. In addition to this, we also discussed few more ideas that will be implemented after GSoC gets over.
 
 **[17/08/2020]:**  After test cases, next step is to build continuous integration pipeline using GitHub actions that will help even after GSoC, when multiple developers will be contributing to this project. I studied the concepts of CI/CD pipelines to develop a robust workflow. However, at present,  deployment is done manually on assigned DBpedia's server. Hence, next step is to include continuous deployment. This step will add more commands to .yml file of the repository. These additional commands will build docker image file and after the successful build, it will be deployed on DBpedia's server.
